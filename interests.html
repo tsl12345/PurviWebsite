@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Interests | Purvi</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <style>
+        body {
+            margin: 0;
+            background: #F4EFE;
+            color: #52634D;
+            font-family: Georgia, serif;
+        }
+
+        nav {
+            background: #DCE4D4;
+            padding: 22px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #52634D;
+            text-decoration: none;
+            margin: 15px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #A17C5E;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            padding: 45px 25px;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 43px;
+            font-weight: normal;
+            color: #75876B;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 22px;
+            margin-top: 40px;
+        }
+
+        .card {
+            background: #E5E8DB;
+            padding: 30px;
+            border: 1px solid #D2D8C8;
+            border-radius: 12px;
+        }
+
+        .card h2 {
+            color: #75876B;
+            font-weight: normal;
+        }
+
+        .card p {
+            color: #817664;
+            line-height: 1.8;
+        }
+
+        .emoji {
+            font-size: 35px;
+        }
+
+        footer {
+            background: #DCE4D4;
+            padding: 22px;
+        }
+
+        @media(max-width:600px) {
+            .cards {
+                grid-template-columns: 1fr;
+            }
+
+            nav a {
+                margin: 6px;
+                font-size: 11px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <a href="index.html">HOME</a>
+    <a href="about.html">ABOUT ME</a>
+    <a href="interests.html">MY INTERESTS</a>
+</nav>
+
+<div class="container">
+
+    <p>✿ THE LITTLE THINGS I LOVE ✿</p>
+
+    <h1>My Interests & Hobbies</h1>
+
+    <p>
+        A collection of things that bring
+        happiness and creativity into my life.
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="emoji">📚</div>
+            <h2>Reading</h2>
+            <p>
+                I love exploring stories,
+                discovering new books and
+                getting lost in fictional worlds.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🎧</div>
+            <h2>Music</h2>
+            <p>
+                Music is a part of my everyday life.
+                I enjoy discovering songs
+                for every mood.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🌿</div>
+            <h2>Nature</h2>
+            <p>
+                I love greenery, peaceful places
+                and exploring the beauty
+                of the natural world.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🎨</div>
+            <h2>Drawing</h2>
+            <p>
+                Drawing allows me to express
+                my creativity and turn
+                ideas into art.
+            </p>
+        </div>
+
+    </div>
+
+</div>
+
+<footer style="text-align:center">
+    Keep creating, exploring and blooming ♡
+</footer>
+
+</body>
+</html>
